@@ -1,0 +1,5 @@
+base de datos en xampp: sis_venta1
+
+usu : admin
+
+pass : admin
